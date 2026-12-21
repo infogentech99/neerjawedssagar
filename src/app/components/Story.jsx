@@ -9,11 +9,10 @@ import { EffectCards } from "swiper/modules";
 export default function Story() {
   const [activeIndex, setActiveIndex] = useState(0);
   const testimonial = [
-    "/assets/image_n2.jpg",
-    "/assets/image_n1.jpg",
-    
     "/assets/image_n3.jpg",
      "/assets/image_n4.jpg",
+     "/assets/image_n2.jpg",
+    "/assets/image_n1.jpg",
   ];
 
   const stories = [

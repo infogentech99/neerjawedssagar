@@ -29,7 +29,7 @@ function Reveal({ from = "bottom", className = "", children }) {
   return (
     <div ref={ref} className={`overflow-hidden ${className}`}>
       <div
-        className={`transition-all duration-1000 ease-out motion-reduce:transition-none ${
+        className={`transition-all duration-3000 ease-out motion-reduce:transition-none ${
           show ? "translate-y-0 opacity-100" : `${hidden} opacity-0`
         }`}
       >

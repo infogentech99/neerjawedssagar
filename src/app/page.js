@@ -3,7 +3,7 @@
 import { useEffect, useState, useRef } from "react";
 import HeroSection from "./components/HeroSection";
 import SecondSection from "./components/SecondSection";
-
+import IntroVideo from "./components/IntroVideo";
 export default function Home() {
   const audioRef = useRef(null);
   const [started, setStarted] = useState(false);
@@ -118,6 +118,7 @@ export default function Home() {
       </div>
 
       <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
+          <IntroVideo />
         <HeroSection />
         <SecondSection />
       </div>

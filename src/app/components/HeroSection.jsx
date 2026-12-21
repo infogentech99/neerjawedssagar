@@ -35,7 +35,14 @@ export default function HeroSection({ onSideChange }) {
         {/* ================= GANESH ================= */}
 
         {/* ================= WEDDING LOGO ================= */}
-        <div className="mt-8 flex flex-col items-center text-center md:mt-18 lg:mt-24">
+         <div className="mt-0 flex flex-col items-center text-center md:mt-8 lg:mt-12">
+          <img
+            src="/assets/ganesh.png"
+            alt="Wedding Logo"
+            className="w-[70px] md:w-[80px] lg:w-[120px]"
+          />
+        </div>
+        <div className="mt-2 flex flex-col items-center text-center md:mt-10 lg:mt-14">
           <img
             src="/assets/logo.png"
             alt="Wedding Logo"
@@ -43,17 +50,9 @@ export default function HeroSection({ onSideChange }) {
           />
         </div>
 
-        {/* <div className="mt-110 flex w-full max-w-[500px] flex-col items-center justify-center gap-4 md:mt-220 lg:mt-360 3xl:mt-220">
-          <ScratchText onReveal={() => setRevealed(true)} />
+   
 
-          {revealed && (
-            <div className="countdown-fade-in">
-              <MarriageCountdown />
-            </div>
-          )}
-        </div> */}
-
-        <div className="mt-110 flex w-full max-w-[500px] flex-col items-center justify-center gap-4 md:mt-220 lg:mt-360 3xl:mt-220">
+        <div className="mt-90 flex w-full max-w-[500px] flex-col items-center justify-center gap-4 md:mt-220 lg:mt-360 3xl:mt-220">
           <div className=" flex flex-col items-center justify-center bg-[url('/assets/scratch_bg.png')] bg-cover bg-center bg-no-repeat h-39 w-92">
             <div className="flex items-center justify-center gap-3">
               <span className="text-[#B99A52] text-[25px]">✦</span>
@@ -79,7 +78,7 @@ export default function HeroSection({ onSideChange }) {
           )}
         </div>
 
-        <ParchmentScroll className="md:mt-30 mt-20">
+        <ParchmentScroll className="md:mt-30 mt-40">
           <div className="flex max-w-[450px] flex-col items-center gap-4 md:gap-3.5 text-center text-[#46270e]">
             <img
               src="/assets/aum.png"
