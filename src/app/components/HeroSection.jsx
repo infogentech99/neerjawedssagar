@@ -65,7 +65,7 @@ export default function HeroSection({ onSideChange }) {
               <span className="text-[#B99A52] text-[25px]">✦</span>
             </div>
 
-            <p className="parisienne-regular text-[#77664D] text-[17px] md:text-[18px] leading-tight">
+            <p className="parisienne-regular text-[#77664D] text-[17px] md:text-[18px] leading-tight mb-1">
               A little surprise awaits...
             </p>
 
