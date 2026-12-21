@@ -51,34 +51,34 @@ export default function MarriageCountdown() {
        
         {/* Days */}
         <div className="absolute md:left-[23%] left-[23%] md:top-[23%] top-[24%] -translate-x-1/2 flex flex-col items-center justify-center w-[18%] md:gap-5 gap-3">
-          <span className="font-cormorant-garamond text-[#775A19] text-[20px] sm:text-3xl md:text-4xl lg:text-[38px] leading-none jacques-francois-regular">
+          <span className="font-cormorant-garamond text-[#775A19] text-[22px] sm:text-3xl md:text-3xl lg:text-[38px] leading-none jacques-francois-regular">
             {timeLeft.days}
           </span>
-          <p className="font-cormorant-garamond text-[#775A19] text-[8px] sm:text-3xl md:text-4xl lg:text-[15px] leading-none jacques-francois-regular uppercase">days</p>
+          <p className="font-cormorant-garamond text-[#775A19] text-[10px] sm:text-3xl md:text-[15px] lg:text-[15px] leading-none jacques-francois-regular uppercase">days</p>
         </div>
 
         {/* Hours */}
         <div className="absolute md:left-[41%] left-[41%] md:top-[23%] top-[24%] -translate-x-1/2 flex flex-col items-center justify-center w-[18%] md:gap-5 gap-3">
-          <p className="font-cormorant-garamond text-[#775A19] text-[20px] sm:text-3xl md:text-4xl lg:text-[38px] leading-none jacques-francois-regular">
+          <p className="font-cormorant-garamond text-[#775A19] text-[22px] sm:text-3xl md:text-3xl lg:text-[38px] leading-none jacques-francois-regular">
             {timeLeft.hours} 
           </p> 
-            <p className="font-cormorant-garamond text-[#775A19] text-[8px] sm:text-3xl md:text-4xl lg:text-[15px] leading-none jacques-francois-regular">HOURS</p>
+            <p className="font-cormorant-garamond text-[#775A19] text-[10px] sm:text-3xl md:text-[15px] lg:text-[15px] leading-none jacques-francois-regular">HOURS</p>
         </div>
 
         {/* Minutes */}
         <div className="absolute md:left-[59%] left-[59%] md:top-[23%] top-[24%] -translate-x-1/2 flex  flex-col items-center justify-center w-[18%] md:gap-5 gap-3">
-          <span className="font-cormorant-garamond text-[#775A19] text-[20px] sm:text-3xl md:text-4xl lg:text-[38px] leading-none jacques-francois-regular">
+          <span className="font-cormorant-garamond text-[#775A19] text-[22px] sm:text-3xl md:text-3xl lg:text-[38px] leading-none jacques-francois-regular">
             {timeLeft.minutes}
           </span>
-          <p className="font-cormorant-garamond text-[#775A19] text-[8px] sm:text-3xl md:text-4xl lg:text-[15px] leading-none jacques-francois-regular uppercase">min</p>
+          <p className="font-cormorant-garamond text-[#775A19] text-[10px] sm:text-3xl md:text-[15px] lg:text-[15px] leading-none jacques-francois-regular uppercase">min</p>
         </div>
 
         {/* Seconds */}
         <div className="absolute left-[77%] md:left-[77%] md:top-[23%] top-[24%] -translate-x-1/2 flex flex-col items-center justify-center w-[18%] md:gap-5 gap-3">
-          <span className="font-cormorant-garamond text-[#775A19] text-[20px] sm:text-3xl md:text-4xl lg:text-[38px] leading-none jacques-francois-regular">
+          <span className="font-cormorant-garamond text-[#775A19] text-[22px] sm:text-3xl md:text-3xl lg:text-[38px] leading-none jacques-francois-regular">
             {timeLeft.seconds}
           </span>
-          <p className="font-cormorant-garamond text-[#775A19] text-[8px] sm:text-3xl md:text-4xl lg:text-[15px] leading-none jacques-francois-regular uppercase">sec</p>
+          <p className="font-cormorant-garamond text-[#775A19] text-[10px] sm:text-3xl md:text-[15px] lg:text-[15px] leading-none jacques-francois-regular uppercase">sec</p>
         </div>
       </div>
      <div className="flex flex-col justify-center items-center">
