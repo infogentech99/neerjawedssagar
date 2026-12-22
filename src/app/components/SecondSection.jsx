@@ -8,18 +8,18 @@ export default function SecondSection() {
       description:
         "Stay prepared for the weather during the wedding celebrations. Check the expected temperature and conditions before travelling.",
     },
-    {
-      title: "Parking",
-      image: "/assets/parking.png",
-      description:
-        "Convenient parking arrangements will be available at the wedding venue for all our guests.",
-    },
-    {
-      title: "Gifts",
-      image: "/assets/gift.png",
-      description:
-        "Your presence, love and blessings are the most precious gifts we could ever receive.",
-    },
+    // {
+    //   title: "Parking",
+    //   image: "/assets/parking.png",
+    //   description:
+    //     "Convenient parking arrangements will be available at the wedding venue for all our guests.",
+    // },
+    // {
+    //   title: "Gifts",
+    //   image: "/assets/gift.png",
+    //   description:
+    //     "Your presence, love and blessings are the most precious gifts we could ever receive.",
+    // },
   ];
 
   return (
@@ -35,14 +35,14 @@ export default function SecondSection() {
       >
         <RSVP />
 
-        <p className="text-[12px] md:text-2xl text-[#5A4D33] jacques-francois-regular uppercase tracking-[4px] font-semibold text-center mt-20">
+        {/* <p className="text-[12px] md:text-2xl text-[#5A4D33] jacques-francois-regular uppercase tracking-[4px] font-semibold text-center mt-20">
           GUEST INFORMATION
         </p>
         <h2 className="text-[#5A4D33] parisienne-regular text-center md:text-4xl text-[30px] lg:text-[60px] leading-tight mt-2">
           Your Guide to the Celebration
-        </h2>
+        </h2> */}
 
-        <section className="w-full px-4 md:px-6 pt-8">
+        <section className="w-full px-4 md:px-6 pt-8 mt-10">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-[1200px] mx-auto">
             {weddingInfo.map((item, index) => (
               <div

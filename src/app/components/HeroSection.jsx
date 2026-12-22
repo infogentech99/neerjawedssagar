@@ -78,53 +78,53 @@ export default function HeroSection({ onSideChange }) {
 
         <ParchmentScroll className="md:mt-30 mt-40">
           <div className="flex max-w-[450px] flex-col items-center gap-4 md:gap-3.5 text-center text-[#46270e]">
-            <img
+            {/* <img
               src="/assets/aum.png"
               alt="Wedding Logo"
               className="w-[55px] sm:w-[50px] md:w-[60px] lg:w-[60px]"
-            />
+            /> */}
             <p className="m-0 text-[20px] md:text-[23px] font-semibold uppercase tracking-[0.18em] text-[#5A4D33]">
               श्री गणेशाय नमः
             </p>
             <p className="m-0 text-[20px] leading-[1.4] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
-              With the blessings of our beloved grandparents,
+              With immense joy and happiness,
             </p>
 
-            <p className="m-0 text-[20px] leading-[1.4] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
+            {/* <p className="m-0 text-[20px] leading-[1.4] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
               Late Shri Mehtab Singh Juneja & Late Smt. Laxmi Devi Juneja,
-            </p>
+            </p> */}
 
             <p className="m-0 text-[20px] leading-[1.2] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
               Mrs. Neelam & Mr. Sushil Kumar Juneja
             </p>
 
             <p className="m-0 text-[20px] leading-[1.4] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
-              cordially invite you and your family to grace the wedding
-              celebrations of their beloved daughter
+              cordially invite you and your family to grace the wedding celebrations of their beloved daughter
             </p>
 
             <p className="m-0 text-[40px] leading-[1.75] text-[#5A4D33] uppercase jacques-francois-regular">
               Neerja
             </p>
-            <p className="m-0 text-[20px] leading-[1.2] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
+             <p className="-mt-4 text-[20px] leading-[1.4] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
+              (Granddaughter of Late Shri Mehtab Singh Juneja & Late Smt. Laxmi Devi Juneja)
+            </p>
+            <p className="mt-3 text-[34px] leading-[1.2] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
               with
             </p>
             <p className="m-0 text-[40px] leading-[1.75] text-[#5A4D33] uppercase jacques-francois-regular">
               Sagar
             </p>
             <p className="m-0 text-[20px] leading-[1.75] text-[#5A4D33] jacques-francois-regular -mt-5">
-              Son of Mrs. Romita & Mr. Harish Kumar Moolchandani and Grandson of
-              Shri Shanker Lal & Smt. Kaushalya Moolchandani
+              (Grandson of Shri Shanker Lal & Smt. Kaushalya Moolchandani) <br/>
+(Son of Mrs. Romita & Mr. Harish Kumar Moolchandani)
             </p>
 
             <p className="m-0 text-[20px] leading-[1.4] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
-              and bless the couple as they embark on their beautiful journey of
-              togetherness.
+              and bless the couple as they embark on their beautiful journey of togetherness.
             </p>
 
             <p className="m-0 text-[20px] leading-[1.4] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
-              Your gracious presence and blessings will make the celebrations
-              truly special.
+              Your gracious presence and blessings will make the celebrations truly special.
             </p>
           </div>
         </ParchmentScroll>

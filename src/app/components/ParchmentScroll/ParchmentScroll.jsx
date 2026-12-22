@@ -567,7 +567,7 @@ function ParchmentScroll({
       className={`flex w-full max-w-full flex-col items-center justify-center overflow-x-clip bg-transparent ${className}`.trim()}
     >
       <div
-        className="relative aspect-[800/1240] w-[min(100%,calc(94vh*0.6452),var(--scroll-max-width))] max-w-full bg-transparent"
+        className="relative aspect-[800/1260] w-[min(100%,calc(94vh*0.6452),var(--scroll-max-width))] max-w-full bg-transparent"
         data-state={state}
         style={cssVars}
       >
