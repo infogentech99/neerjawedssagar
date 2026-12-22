@@ -35,7 +35,7 @@ export default function HeroSection({ onSideChange }) {
         {/* ================= GANESH ================= */}
 
         {/* ================= WEDDING LOGO ================= */}
-         <div className="mt-0 flex flex-col items-center text-center md:mt-8 lg:mt-12">
+        <div className="mt-0 flex flex-col items-center text-center md:mt-8 lg:mt-12">
           <img
             src="/assets/ganesh.png"
             alt="Wedding Logo"
@@ -49,8 +49,6 @@ export default function HeroSection({ onSideChange }) {
             className="w-[80px] sm:w-[65px] md:w-[90px] lg:w-[150px]"
           />
         </div>
-
-   
 
         <div className="mt-90 flex w-full max-w-[500px] flex-col items-center justify-center gap-4 md:mt-220 lg:mt-360 3xl:mt-220">
           <div className=" flex flex-col items-center justify-center bg-[url('/assets/scratch_bg.png')] bg-cover bg-center bg-no-repeat h-39 w-92">
@@ -89,8 +87,11 @@ export default function HeroSection({ onSideChange }) {
               श्री गणेशाय नमः
             </p>
             <p className="m-0 text-[20px] leading-[1.4] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
-              With the blessings of our beloved grandparents, Late Shri Mehtab
-              Singh Juneja & Late Smt Laxmi Devi Juneja
+              With the blessings of our beloved grandparents,
+            </p>
+
+            <p className="m-0 text-[20px] leading-[1.4] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
+              Late Shri Mehtab Singh Juneja & Late Smt. Laxmi Devi Juneja,
             </p>
 
             <p className="m-0 text-[20px] leading-[1.2] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
@@ -98,28 +99,32 @@ export default function HeroSection({ onSideChange }) {
             </p>
 
             <p className="m-0 text-[20px] leading-[1.4] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
-              cordially invite you and your family to join us in celebrating
-              this beautiful occasion and bless the couple as they begin their
-              new journey of togetherness.
-            </p>
-
-            <p className="m-0 text-[20px] leading-[1.4] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
-              Your gracious presence will make our celebration truly
-              special.{" "}
+              cordially invite you and your family to grace the wedding
+              celebrations of their beloved daughter
             </p>
 
             <p className="m-0 text-[40px] leading-[1.75] text-[#5A4D33] uppercase jacques-francois-regular">
               Neerja
             </p>
-            <p className="m-0 text-[18px] leading-[1.75] text-[#5A4D33] jacques-francois-regular -mt-5">
-              D/o <br /> Mrs Neelam & Mr Sushil Kumar Juneja
+            <p className="m-0 text-[20px] leading-[1.2] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
+              with
             </p>
             <p className="m-0 text-[40px] leading-[1.75] text-[#5A4D33] uppercase jacques-francois-regular">
               Sagar
             </p>
-            <p className="m-0 text-[18px] leading-[1.75] text-[#5A4D33] jacques-francois-regular -mt-5">
-              S/o <br /> Grand S/O Shri Shanker Lal & Smt. Kaushalya
-              Moolchandani S/O Mrs. Romita & Mr. Harish Kumar Moolchandani
+            <p className="m-0 text-[20px] leading-[1.75] text-[#5A4D33] jacques-francois-regular -mt-5">
+              Son of Mrs. Romita & Mr. Harish Kumar Moolchandani and Grandson of
+              Shri Shanker Lal & Smt. Kaushalya Moolchandani
+            </p>
+
+            <p className="m-0 text-[20px] leading-[1.4] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
+              and bless the couple as they embark on their beautiful journey of
+              togetherness.
+            </p>
+
+            <p className="m-0 text-[20px] leading-[1.4] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
+              Your gracious presence and blessings will make the celebrations
+              truly special.
             </p>
           </div>
         </ParchmentScroll>
