@@ -3,10 +3,10 @@ import RSVP from "./RSVP";
 export default function SecondSection() {
   const weddingInfo = [
     {
-      title: "Weather",
-      image: "/assets/weather.png",
+      title: "Drop Your Wishes",
+      image: "/assets/blessing.webp",
       description:
-        "Stay prepared for the weather during the wedding celebrations. Check the expected temperature and conditions before travelling.",
+        "Leave your heartfelt wishes and blessings for the couple as they begin their beautiful journey together. ❤️",
     },
     // {
     //   title: "Parking",
