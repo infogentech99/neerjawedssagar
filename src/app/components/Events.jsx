@@ -56,17 +56,17 @@ export default function Events() {
            
            
            <Reveal from="top" className="w-full">
-              <div className="flex w-full flex-row items-start justify-between">
+          
                 <img
                   src="/assets/bhajan_top.webp"
                   alt="Reception Left"
                   className="w-full"
                 />
 
-              </div>
+            
             </Reveal>
            
-            <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-6 ">
+            <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-6 -mt-10">
               <p className="  text-[30px] md:text-5xl lg:text-[50px] text-[#5A4D33] parisienne-regular  text-center font-bold">
                 Divine Musical Evening
               </p>
