@@ -67,7 +67,10 @@ export default function Events() {
             </Reveal>
            
             <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-6 -mt-10">
-              <p className="  text-[30px] md:text-5xl lg:text-[50px] text-[#5A4D33] parisienne-regular  text-center font-bold">
+              <h2 className="text-[#5A4D33] jacques-francois-regular  text-[15px] md:text-xl text-center mt-2">
+               Mrs. Shilpi and Mr. Inder Pal Juneja cordially invite you to
+              </h2>
+              <p className="  text-[30px] md:text-5xl lg:text-[50px] text-[#5A4D33] parisienne-regular  text-center font-bold mt-2">
                 Divine Musical Evening
               </p>
               <h2 className="text-[#A97100] jacques-francois-regular  text-[20px] md:text-xl">
@@ -229,7 +232,10 @@ export default function Events() {
             </Reveal>
 
             <div className="flex flex-col items-center rounded-2xl lg:px-20 px-6 ">
-              <p className=" text-[30px] md:text-5xl lg:text-[50px] font-bold text-white parisienne-regular  tracking-[2px] text-center">
+               <h2 className="text-white jacques-francois-regular  text-[15px] md:text-xl text-center mt-2">
+               Mrs. Santosh and Mr. Madanlal Juneja request your gracious presence on
+              </h2>
+              <p className=" text-[30px] md:text-5xl lg:text-[50px] font-bold text-white parisienne-regular  tracking-[2px] text-center mt-2">
                 The Grand Affair
               </p>
               <h2 className="text-[#FFDD53] jacques-francois-regular text-[20px] md:text-xl">

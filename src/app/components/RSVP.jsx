@@ -23,12 +23,12 @@ MRS. & MR. GULSHAN KALRA
           Smt Pushpa Kalra <br/>
 Mrs. Suman & Mr. Naresh Dua<br/>
 Mrs. Rashmi & Mr. Narendra Khanduja<br/>
+Mrs. Vandana & Mr. Manoj Juneja<br/>
 Mrs. Divya & Mr. Vivek Juneja<br/>
 Mrs. Sanna & Mr. Bharat Juneja<br/>
-Mrs. Diksha & Mr. Rahul Bhatia<br/>
-Mrs. Vandana & Mr. Manoj Juneja<br/>
 Mrs. Tanveer & Mr. Saiyam Juneja<br/>
 Mrs. Preeti & Mr. Ketan Makker<br/>
+Mrs. Diksha & Mr. Rahul Bhatia<br/>
 Mrs. Payal & Mr. Ishmeet Arora
         </p>
 
