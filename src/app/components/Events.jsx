@@ -73,8 +73,14 @@ export default function Events() {
               <h2 className="text-[#A97100] jacques-francois-regular  text-[20px] md:text-xl">
                Bhajan Sandhya
               </h2>
+                <h2 className="text-[#5A4D33] jacques-francois-regular  text-[15px] md:text-xl text-center mt-2">
+               Dr. Swami Vivekanand ji Maharaj and Swami Ravindranand ji on 
+              </h2>
               <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] mt-2">
                Friday, 15th January 2027 
+              </p>
+               <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px]">
+               7pm onwards
               </p>
               <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] py-1">
                SB CASTLE
@@ -121,6 +127,9 @@ export default function Events() {
               </h2>
               <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] mt-2">
                Sunday, 31st January 2027 
+              </p>
+               <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px]">
+               8pm onwards
               </p>
               <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] py-1">
                 NEELAM ORCHID
@@ -174,6 +183,9 @@ export default function Events() {
               <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] mt-2">
                 Monday, 1st February 2027
               </p>
+              <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px]">
+               11am onwards
+              </p>
               <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] py-1">
                 NEELAM ORCHID
               </p>
@@ -221,10 +233,13 @@ export default function Events() {
                 The Grand Affair
               </p>
               <h2 className="text-[#FFDD53] jacques-francois-regular text-[20px] md:text-xl">
-                Cocktail Evening
+                Sagan Ceremony
               </h2>
               <p className="text-white jacques-francois-regular text-[15px] md:text-base lg:text-[25px] mt-2">
                 Monday, 1st February 2027
+              </p>
+              <p className="text-white jacques-francois-regular text-[15px] md:text-base lg:text-[25px]">
+               8pm onwards
               </p>
               <p className="text-white jacques-francois-regular text-[15px] md:text-base lg:text-[25px] py-1">
                 ETERNITY
@@ -276,6 +291,9 @@ export default function Events() {
               </h2>
               <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] mt-2">
                 Tuesday, 2nd February 2027
+              </p>
+              <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px]">
+               12pm onwards
               </p>
               <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] py-1">
                 ETERNITY
@@ -335,6 +353,9 @@ export default function Events() {
               </h2>
               <p className="text-white jacques-francois-regular text-[15px] md:text-base lg:text-[25px] mt-2">
                 Tuesday, 2nd February 2027
+              </p>
+              <p className="text-white jacques-francois-regular text-[15px] md:text-base lg:text-[25px]">
+               8:30pm onwards
               </p>
               <p className="text-white jacques-francois-regular text-[15px] md:text-base lg:text-[25px] py-1">
                 NEELAM ORCHID
